@@ -36,7 +36,7 @@ public class Ejemplo044 {
             
             System.out.println("Ingrese un valor por favor:");
             valor = entrada.nextInt();
-            arreglo1[i]= valor;
+            
             if (valor>=18 && valor<=60){
             arreglo1[i]= valor;
             }else{
