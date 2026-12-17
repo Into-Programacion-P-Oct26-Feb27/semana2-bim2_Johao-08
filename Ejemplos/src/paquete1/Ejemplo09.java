@@ -22,16 +22,19 @@ public class Ejemplo09 {
         // Se declara un arreglo de tipo double, llamado promedios
         double[] promedios =  {8.1, 9, 9.5, 10, 9.9};
         String[] estudiantes = {"Luis", "Ana", "Mónica", "José", "Juan"};
+        String[] carrera = {"Computacion","Electronica","Economia","Derecho","Administracion" };
+        String[] ciclo = {"ciclo1","ciclo4","ciclo2","ciclo9","ciclo5"};
         
         String mensajeFinal = ""; // variable que acumula un reporte final
         // Se hace uso del ciclo repetitivo for para recorrer los arreglos
         // y presentar los valore de las posiciones
         
         for (int i = 0; i < promedios.length; i++) { // estudiantes.length 
-            mensajeFinal = String.format("%sEstudiante:%s - promedio: %.4f\n", 
+            mensajeFinal = String.format("%sEstudiante:%s -Carrera:%s -Promedio: %.4f"
+                    + " -Ciclo: %s\n", 
                     mensajeFinal,
-                    estudiantes[i].toUpperCase(),
-                    promedios[i]);
+                    estudiantes[i].toUpperCase(),// Funcion que permite presentar en mayusculas
+                    carrera[i],promedios[i],ciclo[i] );
         }
         
         System.out.printf("%s\n", mensajeFinal);
